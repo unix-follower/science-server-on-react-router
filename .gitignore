@@ -1,0 +1,7 @@
+/.react-router/
+/build/
+coverage
+node_modules
+.cache
+**/ts/**/.env
+*.tsbuildinfo
